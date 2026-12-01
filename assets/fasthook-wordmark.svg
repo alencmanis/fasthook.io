@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="44" viewBox="0 0 211 44" role="img" aria-label="FastHook">
+  <style>
+    .name { fill: #24292f; }
+    @media (prefers-color-scheme: dark) { .name { fill: #f0f6fc; } }
+  </style>
+  <svg y="2" width="40" height="40" viewBox="0 0 64 64" fill="none">
+    <rect width="64" height="64" rx="14" fill="#F48120"/>
+    <path d="M15 32H46M34 20L48 32L34 44" stroke="#FFF8ED" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <text class="name" x="51" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" font-size="34">FastHook</text>
+</svg>

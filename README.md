@@ -1,4 +1,4 @@
-# <img src="./assets/fasthook.svg" alt="" width="40" height="40" align="center"> FastHook
+# <img src="./assets/fasthook-wordmark.svg" alt="FastHook" width="211" height="44">
 
 **Turn app events and webhooks into visual workflows.** FastHook connects your apps and APIs so an event in one tool can trigger work in another. Build on a visual canvas, or describe a workflow to the AI assistant and review its proposed steps before activation.
 
